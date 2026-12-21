@@ -11,7 +11,7 @@ customize.
 
 The component uses three separate scripts: `HealthAndDamage, Movement and Medkit`.
 
-``HealthAndDamage`` - This script is responsible for calculating the distance between the player and the enemy for player damage. In addition, it handles the ui text that conveys your current health
+``HealthAndDamage`` - This script is responsible for detecting collisions with objects that damage you. In addition, it handles the ui text that conveys your current health
 and if your health is zero, kill the player.
 
 ``Movement`` - This script uses Unity's input system for creating very simple X,Z movement. 
@@ -23,8 +23,6 @@ and if your health is zero, kill the player.
 **The HEALTH AND DAMAGE script includes public variables that allow customization of the code:**
 ``Character`` - Your character object
 ``Enemy`` - Your enemy object
-``Distance`` - Characters distance to the Enemy
-``Distance`` How close to the enemy you need to be to start taking damage
 ``Damage`` - How much damage you take
 ``Health`` - Your current health.
 ``Max health`` - Makes sure your health cannot go above this ceiling
@@ -47,8 +45,6 @@ Before testing, make sure you follow this checklist:
 ``Adjust the values within the character as you please``
 
 **IMPORTANT**
-
---if: damage is too high, distance to check is too low, and your character is too close to the enemies, you will instantly die--
 
 Walk around using WASD, walking near the enemy (depending on what distance your checking for - set this within the character) will damage you, walk into a medkit and you will be healed depending on
 how much you set.
